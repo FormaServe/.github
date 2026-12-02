@@ -1,4 +1,4 @@
-![Banner](Logo.png)
+![Banner](https://raw.githubusercontent.com/FormaServe/.github/main/Logo.png)
 
 ## Hi there 👋
 
