@@ -10,11 +10,10 @@ We are also members of IBMs ISV Advisory Board and our employees have gained IBM
 <br><br>
 We are renowned for our training courses, support & products on the IBM i (aka AS/400 - i5 - iSeries).
 <br><br>
-We've been in business for over 35 years & we've seen many other companies come & go, we have remained dependable through the years by providing unparalleled service & support to our clients.
+We've been in business for over 37 years & we've seen many other companies come & go, we have remained dependable through the years by providing unparalleled service & support to our clients.
 <br><br>
 We have been developing Open Source software for IBM i since the early 2000's and always have time for a natter about Open Source.
-<br><br>
-We believe in keeping the values that started the company over thirty years ago, **Pride, Passion, Knowledge**
+<br>
 
 ## 📹 Our IBM i Training Videos
 While you are here, why not visit our training videos, which can be found [here.](https://learning.formaserve.co.uk)
